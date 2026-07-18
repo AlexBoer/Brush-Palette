@@ -1,6 +1,6 @@
 /**
  * Brush Palette - A floating palette for quickly changing drawing brush settings
- * Compatible with Foundry VTT v13, advanced-drawing-tools, and precise-drawing-tools
+ * Compatible with Foundry VTT v13/v14, advanced-drawing-tools, and precise-drawing-tools
  */
 
 import { BrushPalette } from "./BrushPalette.mjs";
